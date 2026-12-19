@@ -1,5 +1,5 @@
 # 💫 About Me:
-I enjoy learning by doing, breaking things, fixing them, and improving my skills step by step.<br>I’m always curious about how systems work and how code can solve real problems.
+I enjoy programming lol.
 
 
 ## 🌐 Socials:
